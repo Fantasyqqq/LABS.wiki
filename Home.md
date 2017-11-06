@@ -12,7 +12,7 @@
 Все индивидуальные задачи должны регистрироваться в баг-трекере
 
 Типовой задачей каждого студента является разработка собственного одностраничного приложения (SPA, single page application), в качестве примеров можно взять следующие:
-* [Простые часы](\\alpha\i114-12$\Мои документы\4 курс\Игнатьева\1.html)
+* [Простые часы](https://www.w3schools.com/graphics/canvas_clock_start.asp)
 * [Простая графическая игра](http://www.w3schools.com/graphics/game_intro.asp)
 * [Простые геометрические преобразования](https://www.khanacademy.org/computing/computer-programming/programming-games-visualizations/programming-3d-shapes/a/rotating-3d-shapes)
 * [Простая задача на метод Монте-Карло](http://paul.1gb.ru/iot/gauss/)
